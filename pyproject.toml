@@ -6,7 +6,11 @@ authors = [
     { name = "RafatMeraz", email = "razhossain201@gmail.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "apache-airflow>=3.4.1",
+    "apache-airflow-providers-http>=6.5.0",
+    "apache-airflow-providers-postgres>=7.1.2",
+]
 
 [project.scripts]
 airflow-etl-pipeline = "airflow_etl_pipeline:main"
